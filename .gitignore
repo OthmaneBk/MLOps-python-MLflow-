@@ -1,3 +1,10 @@
 .venv/
 mlruns/
 confusion_matrix.png
+.dvc/.gitignore
+data/.gitignore
+drift_report.html
+dvc-storage/
+src/__pycache__/
+data/churn_production_drifted.csv
+models/
