@@ -1,0 +1,4 @@
+[core]
+    remote = local_remote
+['remote "local_remote"']
+    url = C:\Users\Pc-pro\Desktop\othmane\MLOPS\mlops-churn-project\dvc-storage
